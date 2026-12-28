@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dylan Baumgartner</title>
+  <meta name="description" content="Full-stack engineer in Zurich. Integration, Kafka and LLM agents. Projects, a free book on agent architecture, the Claude skills I use, and my CV.">
+  <meta property="og:title" content="Dylan Baumgartner">
+  <meta property="og:description" content="Full-stack engineer in Zurich. Projects, writing, Claude skills and CV.">
+  <meta property="og:image" content="https://dylanbaumgartner.ch/assets/img/freeride-lines.png">
+  <meta property="og:url" content="https://dylanbaumgartner.ch/">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="intro">
+    <h1>Dylan Baumgartner</h1>
+    <p class="lede">I’m a full-stack engineer in Zurich. Most of my work connects new software to the systems a company already runs, through APIs, adapters and Kafka. Lately that means LLM agents.</p>
+    <nav class="contact" aria-label="Contact and CV">
+      <a href="files/dylan-baumgartner-cv.pdf">CV (PDF)</a>
+      <a href="https://github.com/mrspacerobot">GitHub</a>
+    </nav>
+  </header>
+
+  <figure class="map">
+    <img src="assets/img/freeride-lines.png" width="1120" height="736"
+         alt="Outline of Switzerland with about 1,600 short freeride lines drawn on it, thickest in Valais, Central Switzerland and the Engadin.">
+    <figcaption>Every line in <a href="#freeride">Swiss Freeride 3D</a>: 1,582 couloirs and faces, with the 21 classic lift-served descents drawn heavier. The stipple shows where lines crowd together. Line data from <a href="https://www.camptocamp.org">camptocamp.org</a>, CC&nbsp;BY-SA.</figcaption>
+  </figure>
+
+  <main>
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+
+      <article class="entry" id="freeride">
+        <p class="when">2026<br>Live</p>
+        <div class="body">
+          <h3>Swiss Freeride 3D</h3>
+          <p>A 3D map of freeride lines in Switzerland: couloirs, faces and classics like Galtiberg, Laub and Chaiserstuel, on swisstopo terrain with today’s SLF avalanche bulletin, an elevation profile for each line and a fly-through.</p>
+          <p class="stack">Vue 3, TypeScript, MapLibre GL, Pinia; a Python pipeline builds the line data.</p>
+          <p class="links"><a href="https://swiss-freeride-3d.vercel.app">Open the map</a></p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <p class="when">2026<br>In progress</p>
+        <div class="body">
+          <h3>Tomi</h3>
+          <p>Duolingo for cooking, starting from what’s in your fridge. You photograph the fridge, and Tomi picks tonight’s recipe so it uses what you have and practises the next skill on your path, then talks you through it step by step.</p>
+          <p class="stack">iPhone app in SwiftUI; Rust API on Cloud Run with Supabase sign-in; a knowledge graph of cooking techniques behind the lessons.</p>
+          <p class="links"><a href="https://github.com/mrspacerobot/tomi">App code</a> <a href="https://github.com/mrspacerobot/tomi-backend">API code</a> <a href="https://claude.ai/artifact/BrdEu3wKwsLi4wUEyfoAoa">Web prototype</a></p>
+        </div>
+        <div class="pics">
+          <img src="assets/img/tomi-recipe.png" width="210" height="456" alt="Tomi recipe screen: seared chicken thighs with lemon-butter pan sauce, with an ingredient list marking what to buy.">
+          <img src="assets/img/tomi-settings.png" width="210" height="456" alt="Tomi settings screen asking which foods you never eat, with allergens and other things to skip.">
+        </div>
+      </article>
+
+      <article class="entry">
+        <p class="when">2026<br>Early prototype</p>
+        <div class="body">
+          <h3>Domain Lens</h3>
+          <p>A terminal tool for following how data flows through a system: pick a step, read and edit the code behind it, and review the Git changes before you commit. Meant to work alongside coding agents rather than inside one.</p>
+          <p class="stack">Prototype in Python with Textual; a Rust version is planned.</p>
+          <p class="links"><a href="https://github.com/mrspacerobot/domain-lens">Code</a></p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <p class="when">2026</p>
+        <div class="body">
+          <h3>Junto</h3>
+          <p>Find people to do activities with. Plans update live for everyone in them, with places shown on a map.</p>
+          <p class="stack">Spring Boot on Java 21 and PostgreSQL; Vue 3 frontend with Leaflet and STOMP over WebSockets; Docker Compose for local development.</p>
+          <p class="links"><a href="https://github.com/mrspacerobot/junto">Code</a></p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <p class="when">Hardware<br>Built</p>
+        <div class="body">
+          <h3>E-paper CO₂ monitor</h3>
+          <p>An ESP32 board with an e-paper screen and a Sensirion SCD41 sensor that shows the CO₂ level in the room. The screen keeps the last reading without drawing power, so it can sit on a shelf and refresh only now and then.</p>
+          <p class="stack">LILYGO T5 (ESP32), SCD41, e-paper display.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <p class="when">Hardware<br>In progress</p>
+        <div class="body">
+          <h3>Local voice assistant</h3>
+          <p>A microphone satellite sends what you say to a server at home. Whisper turns it into text and a language model decides what to do, for example dim the Hue lights, without a cloud speaker in between.</p>
+          <p class="stack">Microphone satellite, Whisper, a local LLM, Philips Hue.</p>
+        </div>
+      </article>
+
+      <article class="entry">
+        <p class="when">2022<br>Group project</p>
+        <div class="body">
+          <h3>Swiss glacier changes</h3>
+          <p>Can temperature and Switzerland’s greenhouse-gas emissions explain glacier retreat? Using GLAMOS length records for 118 glaciers from 1990 to 2019, we found they shrank by 20 m a year on average, faster every decade; in a linear regression, only the time trend was significant.</p>
+          <p class="stack">A four-person project for the ESC 403 course. I set up the repository and data sources and wrote the Python notebook; the analysis is in R.</p>
+          <p class="links"><a href="https://github.com/mrspacerobot/swiss_glacier_changes">Code</a></p>
+        </div>
+        <div class="pics">
+          <img src="assets/img/glacier-trajectories.png" width="400" height="467" alt="Chart of cumulative length change for each glacier from 1990 to 2020; almost every line falls, a few by more than 2 km.">
+        </div>
+      </article>
+    </section>
+
+    <section id="writing" aria-labelledby="writing-h">
+      <h2 id="writing-h">Writing</h2>
+      <article class="entry book">
+        <p class="when">2026<br>Free</p>
+        <div class="body">
+          <h3>AI Agent Architecture: An Implementation Guide</h3>
+          <p>How to build agents that hold up in production: agent patterns, tool design, MCP, evals, streaming to the browser and a durable orchestrator on Kafka. Eighteen chapters with runnable Python and Java/Spring code.</p>
+          <ul class="downloads">
+            <li><a href="files/ai-agent-architecture/AI-Agent-Architecture-Implementation-Guide-eink.epub">EPUB for e-ink readers</a> <span>2.2 MB, greyscale</span></li>
+            <li><a href="files/ai-agent-architecture/AI-Agent-Architecture-Implementation-Guide.epub">EPUB</a> <span>4.9 MB</span></li>
+            <li><a href="files/ai-agent-architecture/AI-Agent-Architecture-Implementation-Guide.pdf">PDF</a> <span>153 pages, 5.6 MB</span></li>
+            <li><a href="files/ai-agent-architecture/ai-agent-architecture-code.zip">Code</a> <span>ZIP, 34 files</span></li>
+          </ul>
+        </div>
+        <div class="pics">
+          <img src="assets/img/book-cover.png" width="200" height="283" alt="Cover of AI Agent Architecture: An Implementation Guide, with a diagram of connected agents.">
+        </div>
+      </article>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Claude skills</h2>
+      <p class="section-note">Instructions I give Claude for work I repeat. Each skill is a folder with a <code>SKILL.md</code> in the open <a href="https://agentskills.io">Agent Skills</a> format; you can add any of them to Claude or Claude Code. They live in <a href="https://github.com/mrspacerobot/skills">one repository</a>.</p>
+      <ul class="skills" id="skills-list">
+        <li>
+          <a href="https://github.com/mrspacerobot/skills/tree/main/skills/ereader-research-book">ereader-research-book</a>
+          <p>Research a topic and build an offline e-reader book (e-ink EPUB, colour EPUB, PDF) that explains the main sources with worked examples, diagrams and tested code.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="cv" aria-labelledby="cv-h">
+      <h2 id="cv-h">Experience</h2>
+      <ol class="timeline">
+        <li class="entry">
+          <p class="when">Apr 2025<br>to now</p>
+          <div class="body">
+            <h3>Cloud &amp; Site Reliability Engineer, Consor AG</h3>
+            <p>Consor builds a policy-processing platform for insurers in Switzerland and Germany. I work with insurers’ process owners and engineers, own an offline-capable field app (Spring Boot, Vue 3 PWA) that syncs into the platform over OpenAPI and Kafka, proposed and prototyped a mobile agent for industrial risk assessment, and run production on Kubernetes and AWS.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="when">Apr 2023<br>to Apr 2025</p>
+          <div class="body">
+            <h3>Fullstack Software Engineer, Consor AG</h3>
+            <p>Extended a large legacy underwriting platform without breaking customer workflows: Java services, REST APIs, data models and frontends for policy and document workflows, plus OpenTelemetry for the Jakarta EE core.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="when">Aug 2020<br>to Feb 2023</p>
+          <div class="body">
+            <h3>AI Solutions Working Student, Siemens Building Technologies</h3>
+            <p>Built a machine-learning system that repairs broken GUI tests and took it into the automated testing tools used by international teams.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <p class="when">Sep 2019<br>to Feb 2023</p>
+          <div class="body">
+            <h3>BSc Computer Science, University of Zurich</h3>
+            <p>Minor in Computational Sciences and Statistics.</p>
+          </div>
+        </li>
+      </ol>
+      <p class="section-note">German, Swiss German and English, French at B2. <a href="files/dylan-baumgartner-cv.pdf">Download the full CV (PDF)</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Set in Literata, a typeface made for reading on screens. The pictures are dithered to the same four greys as the page, the way an e-paper display draws them.</p>
+  </footer>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>
